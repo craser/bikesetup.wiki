@@ -39,14 +39,15 @@
 ** final corner
 ** sprint
 * Race Strategy
-** line up at the front
-*** First or second row. Behind known fast riders is fine-- they'll start fast & clean. 
-** start fast & clean
-*** Get away quick & find open road. Stay with the leaders.
-** grab a wheel on the flats
-*** The flat section along the lake is ~2:30. Get on someone's wheel & recover or gain speed.
-** brake less, coast more
-*** Resist the urge to pedal on the downhills. It's a rare chance to recover.
+
+* * line up at the front
+* * * First or second row. Behind known fast riders is fine-- they'll start fast & clean. 
+* * start fast & clean
+* * * Get away quick & find open road. Stay with the leaders.
+* * grab a wheel on the flats
+* * * The flat section along the lake is ~2:30. Get on someone's wheel & recover or gain speed.
+* * brake less, coast more
+* * * Resist the urge to pedal on the downhills. It's a rare chance to recover.
 
 # Post-Race Protocol
 * protein shake immediately post-race
