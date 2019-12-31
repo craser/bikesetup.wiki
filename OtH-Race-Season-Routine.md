@@ -7,7 +7,7 @@
     * legs race better with a little intensity (~10 min @ 165+ BPM)
 
 # Race Day
-* Pre-Race Checklist
+## Pre-Race Checklist
     * number plate
     * water bottles (2)
     * drink mix
