@@ -39,7 +39,7 @@
     * final corner
     * sprint
 * Race Strategy
-    * ine up at the front
+    * line up at the front
         * First or second row. Behind known fast riders is fine-- they'll start fast & clean. 
     * start fast & clean
         * Get away quick & find open road. Stay with the leaders.
