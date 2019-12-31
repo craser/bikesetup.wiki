@@ -1,1 +1,1 @@
-Welcome to the bikesetup wiki!
+[OtH-Race-Season-Routine](OtH-Race-Season-Routine)
